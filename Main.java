@@ -14,7 +14,7 @@ void main() {
 //125 mod 24 = 5
 
     Scanner sc = new Scanner(System.in);
-   System.out.println("Input first number: ");
+ /*  System.out.println("Input first number: ");
     int num1= sc.nextInt();
     System.out.println( "Input second number: ");
     int num2= sc.nextInt();
@@ -247,7 +247,7 @@ else
     for (int i=length-1; i>=0 ;i--) {
         System.out.print(num_converted.charAt(i));
     }
-
+*/
 
 //17. Write a program to enter the numbers till the user wants and at the end the
 //program should display the largest and smallest numbers entered.
@@ -256,20 +256,20 @@ else
     int smallest=0;
     int largest=0;
    // int comp=0;
-   int comp_l=0;
-   int comp_s=0;
+  // int comp_l=0;
+   //int comp_s=0;
     do{
         System.out.println("Enter the number or -1 to stop:");
         n= sc.nextInt();
         if(n==-1)
               break;
-        else if (n<comp_l) {
+        else if (n<smallest) {
             smallest = n;
-            comp_l=n;
+            //comp_s=n;
         }
-        else if(n>comp_s) {
+        else if(n>largest) {
             largest = n;
-            comp_s=n;
+            //comp_l=n;
         }
 
     } while(n!=-1);
