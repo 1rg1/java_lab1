@@ -14,7 +14,7 @@ void main() {
 //125 mod 24 = 5
 
     Scanner sc = new Scanner(System.in);
- /*  System.out.println("Input first number: ");
+   System.out.println("Input first number: ");
     int num1= sc.nextInt();
     System.out.println( "Input second number: ");
     int num2= sc.nextInt();
@@ -44,7 +44,7 @@ void main() {
     }
 
 
-//Write a Java program to print the area and perimeter of a circle.
+//3. Write a Java program to print the area and perimeter of a circle.
 
     System.out.println("Radius: ");
     double radius=sc.nextDouble();
@@ -185,8 +185,10 @@ else
     int nu_m2= sc.nextInt();
     System.out.println("Input third number: ");
     int nu_m3= sc.nextInt();
+    System.out.println("Input forth number: ");
+    int nu_m4= sc.nextInt();
 
-if ( nu_m1==nu_m2 && nu_m1==nu_m3)
+if ( nu_m1==nu_m2 && nu_m1==nu_m3 && nu_m1==nu_m4)
     System.out.println("Numbers are equal! ");
 else
     System.out.println("Numbers are not equal! ");
@@ -247,32 +249,27 @@ else
     for (int i=length-1; i>=0 ;i--) {
         System.out.print(num_converted.charAt(i));
     }
-*/
+
 
 //17. Write a program to enter the numbers till the user wants and at the end the
 //program should display the largest and smallest numbers entered.
 
-    int n=0;
-    int smallest=0;
-    int largest=0;
-   // int comp=0;
-  // int comp_l=0;
-   //int comp_s=0;
-    do{
-        System.out.println("Enter the number or -1 to stop:");
+    int n;
+    System.out.println("Enter the numbers or -1 to stop:");
+    n= sc.nextInt();
+    int smallest=n;
+    int largest=n;
+        do{
+        System.out.println("Enter the numbers or -1 to stop:");
         n= sc.nextInt();
-        if(n==-1)
-              break;
-        else if (n<smallest) {
+        if (n==-1)
+            break;
+        else if (n<smallest)
             smallest = n;
-            //comp_s=n;
-        }
-        else if(n>largest) {
+        else if (n>largest)
             largest = n;
-            //comp_l=n;
-        }
-
     } while(n!=-1);
+        
     System.out.println("the large number : "+largest);
     System.out.println("the small number : "+smallest);
 
